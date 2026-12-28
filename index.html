@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>雅思口语 Part 2 · 串题学生手册</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;}
+body{background:#e9eef5;color:#1e293b;line-height:1.7;padding:28px 20px 80px;}
+.wrap{max-width:1280px;margin:0 auto;}
+.hero{background:linear-gradient(135deg,#3b55d6,#4e6ef2);color:#fff;border-radius:22px;padding:42px 48px;box-shadow:0 18px 50px rgba(59,85,214,.22);}
+.hero .k{font-size:15px;font-weight:700;letter-spacing:3px;opacity:.85;}
+.hero h1{font-size:40px;font-weight:800;margin:10px 0 12px;line-height:1.25;}
+.hero p{font-size:18px;opacity:.95;}
+.hero .stats{display:flex;gap:14px;margin-top:24px;flex-wrap:wrap;}
+.hero .stat{background:rgba(255,255,255,.16);border-radius:14px;padding:12px 22px;font-size:16px;}
+.hero .stat b{font-size:26px;margin-right:6px;}
+.sec-h{font-size:26px;font-weight:800;margin:44px 0 18px;display:flex;align-items:center;gap:12px;}
+.sec-h .bar{width:6px;height:28px;background:#4e6ef2;border-radius:4px;}
+.guide{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;}
+.card{background:#fff;border-radius:18px;padding:24px 28px;box-shadow:0 8px 28px rgba(30,50,90,.08);border-top:5px solid #4e6ef2;}
+.card h3{font-size:21px;margin-bottom:10px;color:#1e293b;}
+.card p,.card li{font-size:16.5px;color:#475569;}
+.card ul{padding-left:22px;margin-top:6px;}
+.card li{margin:5px 0;}
+.card.amber{border-top-color:#f59e0b;}
+.card.green{border-top-color:#10b981;}
+.card.purple{border-top-color:#8b5cf6;}
+.bigidea{background:#eef1fe;border-radius:14px;padding:16px 20px;font-size:18px;color:#2b3a8f;font-weight:700;margin-top:8px;}
+.timebar{display:grid;grid-template-columns:30fr 60fr 30fr;gap:8px;margin:14px 0 10px;}
+.tb{border-radius:12px;padding:14px 12px;text-align:center;color:#fff;font-weight:800;}
+.tb small{display:block;font-size:14px;font-weight:600;opacity:.9;margin-top:3px;}
+.tb.t1{background:#8b5cf6;} .tb.t2{background:#4e6ef2;} .tb.t3{background:#10b981;}
+.legend{display:grid;grid-template-columns:repeat(2,1fr);gap:10px 20px;margin-top:6px;}
+.lg{font-size:16.5px;color:#475569;display:flex;align-items:baseline;gap:10px;}
+.lg .sym{min-width:64px;font-weight:800;color:#4e6ef2;font-size:18px;}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;}
+.step{background:#fff;border-radius:16px;padding:18px 20px;box-shadow:0 6px 20px rgba(30,50,90,.07);border-top:5px solid #10b981;}
+.step .n{width:36px;height:36px;border-radius:11px;background:#e7f8f1;color:#059669;font-size:19px;font-weight:800;display:flex;align-items:center;justify-content:center;margin-bottom:8px;}
+.step h4{font-size:17px;margin-bottom:5px;}
+.step p{font-size:15.5px;color:#64748b;}
+.nav{display:flex;flex-wrap:wrap;gap:10px;}
+.chip{background:#fff;border:1px solid #dbe3f0;border-radius:12px;padding:10px 15px;text-decoration:none;color:#1e293b;font-size:16px;display:inline-flex;align-items:center;gap:8px;transition:.2s;}
+.chip:hover{border-color:#4e6ef2;transform:translateY(-2px);box-shadow:0 6px 16px rgba(78,110,242,.14);}
+.chip b{color:#4e6ef2;font-size:15px;}
+.chip span{font-size:13px;color:#94a3b8;background:#f1f5f9;border-radius:8px;padding:1px 7px;}
+.core{background:#fff;border-radius:20px;padding:28px 32px;margin:22px 0;box-shadow:0 10px 30px rgba(30,50,90,.08);border-top:6px solid #4e6ef2;scroll-margin-top:20px;}
+.core-h{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:14px;}
+.cnum{background:#4e6ef2;color:#fff;font-size:16px;font-weight:800;border-radius:10px;padding:4px 13px;}
+.core-h h2{font-size:24px;font-weight:800;}
+.cnt{margin-left:auto;font-size:15px;color:#64748b;background:#f1f5f9;border-radius:10px;padding:3px 12px;}
+.anchor{font-size:15.5px;color:#64748b;margin-bottom:16px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;}
+.anchor-t{font-weight:800;color:#475569;}
+code{background:#f1f5f9;border-radius:7px;padding:2px 9px;color:#334155;font-size:15px;}
+.tag{display:inline-block;font-size:14px;font-weight:800;border-radius:8px;padding:3px 11px;white-space:nowrap;}
+.tag-shared{background:#eef1fe;color:#3b55d6;}
+.tag-start{background:#ede9fe;color:#6d28d9;}
+.tag-end{background:#d1fae5;color:#047857;}
+.tag-vocab{background:#fef3c7;color:#b45309;}
+.shared{background:#f8faff;border:2px solid #dce4ff;border-radius:16px;padding:20px 24px;margin-bottom:18px;}
+.shared-h{display:flex;align-items:center;gap:12px;margin-bottom:12px;flex-wrap:wrap;}
+.shared-tip{font-size:15px;color:#64748b;}
+.line{font-size:17.5px;color:#1e293b;line-height:2.05;}
+.line.big{font-size:19px;}
+.line strong{color:#1e40af;font-weight:800;}
+.line em{color:#0f766e;font-style:italic;}
+.cue-list,.vp-grid-wrap{display:grid;gap:14px;}
+.cue{border:1px solid #e6ecf5;border-radius:14px;padding:16px 20px;background:#fff;}
+.cue-h{font-size:17px;font-weight:800;color:#1e293b;margin-bottom:12px;}
+.cue-h em{font-style:normal;color:#1e293b;}
+.zh{font-size:14.5px;color:#94a3b8;font-weight:600;margin-left:10px;}
+.cue-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.vp-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+.cue-cell{background:#fafbfe;border-radius:11px;padding:12px 15px;}
+.cue-cell .tag{margin-bottom:8px;}
+.cue-cell .line{font-size:16.5px;line-height:1.95;}
+.vocab{margin-top:18px;background:#fffbeb;border-radius:12px;padding:14px 18px;display:flex;align-items:flex-start;gap:12px;flex-wrap:wrap;}
+.vocab-w{font-size:15.5px;color:#92400e;line-height:1.8;}
+.frames{background:#fff;border-left:6px solid #f59e0b;border-radius:14px;padding:18px 24px;margin-top:16px;box-shadow:0 6px 20px rgba(30,50,90,.06);}
+.frames ul{padding-left:22px;}
+.frames li{font-size:16.5px;color:#475569;margin:6px 0;}
+.endnote{background:#1e293b;color:#fff;border-radius:18px;padding:28px 34px;margin-top:34px;}
+.endnote h3{font-size:22px;margin-bottom:8px;}
+.endnote p{font-size:16.5px;opacity:.9;}
+.check{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:18px;}
+.ck{background:rgba(255,255,255,.1);border-radius:10px;padding:10px 16px;font-size:16px;cursor:pointer;user-select:none;}
+.ck.on{text-decoration:line-through;opacity:.55;}
+@media(max-width:900px){
+  .guide,.cue-grid,.vp-grid,.check{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr 1fr;}
+  .hero{padding:30px 26px;} .hero h1{font-size:30px;}
+  .core{padding:22px 20px;} .line.big{font-size:17.5px;}
+  .legend{grid-template-columns:1fr;}
+}
+@media print{
+  body{background:#fff;padding:0;} .nav{display:none;}
+  .core,.card,.cue{box-shadow:none;break-inside:avoid;}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="hero">
+  <div class="k">IELTS SPEAKING · PART 2</div>
+  <h1>串题学生手册</h1>
+  <p>不用准备 46 个故事。背熟 14 段「中间的 60 秒」，考场只换开头和结尾。</p>
+  <div class="stats">
+    <div class="stat"><b>14</b>个故事核</div>
+    <div class="stat"><b>46</b>道覆盖题</div>
+    <div class="stat"><b>60s</b>每段逐字复用</div>
+  </div>
+</div>
+
+<h2 class="sec-h"><span class="bar"></span>一、先看懂：什么是串题</h2>
+<div class="guide">
+  <div class="card">
+    <h3>一个故事，回答好几道题</h3>
+    <p>Part 2 每题都要说满 2 分钟，但真正占时间的是「中间发生了什么」这一段。</p>
+    <div class="bigidea">同一段具体经历，可以原样回答多张不同的题卡——只换开头怎么点题、结尾怎么扣最后一问。</div>
+  </div>
+  <div class="card amber">
+    <h3>要背的，只有中间那一段</h3>
+    <p>每个故事核里：</p>
+    <ul>
+      <li><b>共享段 2</b>：约 60 秒，核内所有题一字不改，背熟它；</li>
+      <li><b>开头 / 结尾</b>：每张题卡各给好现成两句，练到能顺口接上；</li>
+      <li><b>词汇包</b>：把这段里的高分表达一起记下来。</li>
+    </ul>
+  </div>
+</div>
+
+<h2 class="sec-h"><span class="bar"></span>二、2 分钟怎么分配</h2>
+<div class="card purple">
+  <div class="timebar">
+    <div class="tb t1">段 1 · 背景点题<small>30 秒 · 55–65 词</small></div>
+    <div class="tb t2">段 2 · 主体展开<small>60 秒 · 120–135 词（背熟这段）</small></div>
+    <div class="tb t3">段 3 · 原因 / 感受<small>30 秒 · 65–75 词</small></div>
+  </div>
+  <p>全文 245–270 词，按 130–145 词/分钟正好落在 1:45–2:00。<b>段 2 是唯一要背的段落，也是唯一能原样复用的段落。</b>段 1、段 3 每题现改。</p>
+</div>
+
+<h2 class="sec-h"><span class="bar"></span>三、标注怎么看（练发音用）</h2>
+<div class="card green">
+  <div class="legend">
+    <div class="lg"><span class="sym"><strong>粗体</strong></span>句子重音（只落整词，一句通常 1–2 个焦点词）</div>
+    <div class="lg"><span class="sym">/</span>意群停顿，换气、断句</div>
+    <div class="lg"><span class="sym">⌣</span>连读（辅音结尾接元音开头，同一意群内）</div>
+    <div class="lg"><span class="sym">↘ / ↗</span>↘ 降调收尾　↗ 升调未完</div>
+  </div>
+  <p style="margin-top:12px;color:#64748b;font-size:15.5px;">不标词内重音。练的时候先按「/」断开，再把粗体词顶上去、把「⌣」连起来，最后照 ↘↗ 收调。</p>
+</div>
+
+<h2 class="sec-h"><span class="bar"></span>四、怎么练（4 步）</h2>
+<div class="steps">
+  <div class="step"><div class="n">1</div><h4>背熟共享段 2</h4><p>按标注练重音、停顿、连读，直到不看稿能顺下来。</p></div>
+  <div class="step"><div class="n">2</div><h4>配开头和结尾</h4><p>挑一张题卡，把它的开头 + 共享段 2 + 结尾连起来说一遍。</p></div>
+  <div class="step"><div class="n">3</div><h4>计时录音</h4><p>目标 1:45–2:00。超了减细节，不够就补一个具体例子。</p></div>
+  <div class="step"><div class="n">4</div><h4>同核换题</h4><p>换另一张题卡，只换开头结尾，中间那段照说，练「不卡壳」。</p></div>
+</div>
+
+<h2 class="sec-h"><span class="bar"></span>五、14 个故事核 · 目录</h2>
+<div class="nav"><a class="chip" href="#core1"><b>1</b> 外婆的阳台<span>2题</span></a><a class="chip" href="#core2"><b>2</b> 发小阿哲<span>2题</span></a><a class="chip" href="#core3"><b>3</b> 英语老师 + 学英语<span>4题</span></a><a class="chip" href="#core4"><b>4</b> 表哥的小公司<span>2题</span></a><a class="chip" href="#core5"><b>5</b> 安静图书馆 + 一本动物故事书<span>4题</span></a><a class="chip" href="#core6"><b>6</b> 北京博物馆<span>2题</span></a><a class="chip" href="#core7"><b>7</b> 暴雨取消徒步<span>3题</span></a><a class="chip" href="#core8"><b>8</b> 早起赶路 + 堵车 + 手机故障<span>4题</span></a><a class="chip" href="#core9"><b>9</b> 组织校运会<span>4题</span></a><a class="chip" href="#core10"><b>10</b> 决定换专业<span>4题</span></a><a class="chip" href="#core11"><b>11</b> WeChat<span>2题</span></a><a class="chip" href="#core12"><b>12</b> 外婆的节庆食物<span>2题</span></a><a class="chip" href="#core13"><b>13</b> 一次城市短途旅行<span>3题</span></a><a class="chip" href="#core14"><b>14</b> 深圳的城市空间<span>2题</span></a><a class="chip" href="#viewpoint"><b>观点包</b> 6 道观点题<span>6题</span></a></div>
+
+<h2 class="sec-h"><span class="bar"></span>六、故事核内容</h2>
+
+    <section class="core" id="core1">
+      <div class="core-h"><span class="cnum">核 1</span><h2>外婆的阳台</h2><span class="cnt">2 道题</span></div>
+      <div class="anchor"><span class="anchor-t">记忆锚点</span><code>`grandma</code> · <code>balcony</code> · <code>pots</code> · <code>give it a week</code> · <code>phone`</code></div>
+      <div class="shared">
+        <div class="shared-h"><span class="tag tag-shared">共享段 2</span><span class="shared-tip">约 60 秒 · 下面这几道题，这一段一字不改，直接背熟</span></div>
+        <div class="line big">She lives in this old apartment in <strong>SHENZHEN</strong> / with a tiny <strong>BALCONY</strong>, / and it's absolutely <strong>PACKED</strong> with pots — / mint, chillies, a couple of orchids, / even <strong>TOMATOES</strong> she grew from <strong>SEED</strong>↘. / Every <strong>MORNING</strong>, / before it gets too hot, / she's out there ⌣checking the <strong>SOIL</strong> / and ⌣watering things, / turning the pots ⌣round so they all get <strong>SUN</strong>↘. / And she's <strong>NEVER</strong> thrown a plant away, / even when it looks half-<strong>DEAD</strong> — / she'll ⌣move it to a shadier <strong>CORNER</strong> / and go, / "<strong>GIVE</strong> it a week,"↘ / and, honestly, / half the <strong>TIME</strong> it actually comes <strong>BACK</strong>↘. / She even ⌣taught herself to ⌣look things <strong>UP</strong> on her <strong>PHONE</strong> / when a leaf goes <strong>YELLOW</strong>, / which is <strong>FUNNY</strong>, / 'cause my dad still just <strong>GETS</strong> it wrong↘.</div>
+      </div>
+      <div class="cue-list">
+        <div class="cue">
+          <div class="cue-h"><em>An Older Person You Admire</em><span class="zh">敬佩长辈</span></div>
+          <div class="cue-grid">
+            <div class="cue-cell"><span class="tag tag-start">开头 · 换</span><div class="line"><strong>Um</strong>, / the person that comes to mind is my <strong>GRANDMA</strong>↘ / — my mum's mum, / she's in her <strong>SEVENTIES</strong> now↘. / I've known her my <strong>WHOLE</strong> life, / but I really <strong>GOT</strong> to know her / when I was maybe <strong>TEN</strong>, / 'cause I'd stay with her after <strong>SCHOOL</strong>↘.</div></div>
+            <div class="cue-cell"><span class="tag tag-end">结尾 · 换</span><div class="line">The <strong>REASON</strong> I admire her / isn't the plants themselves / so much as <strong>HOW</strong> she handles <strong>THINGS</strong>↘. / She <strong>NEVER</strong> complains, / and she's still curious at her <strong>AGE</strong>↘. / That's the person I look <strong>UP</strong> to↘.</div></div>
+          </div>
+        </div>
+        <div class="cue">
+          <div class="cue-h"><em>A Person Who Loves Growing Plants at Home or in the Garden</em><span class="zh">爱种植物</span></div>
+          <div class="cue-grid">
+            <div class="cue-cell"><span class="tag tag-start">开头 · 换</span><div class="line"><strong>Um</strong>, / my <strong>GRANDMA</strong>, / definitely↘ / — the thing is, / she's completely <strong>OBSESSED</strong> with <strong>GROWING</strong> stuff↘. / She's in her <strong>SEVENTIES</strong> / and lives in this old apartment in <strong>SHENZHEN</strong>↘.</div></div>
+            <div class="cue-cell"><span class="tag tag-end">结尾 · 换</span><div class="line">So yeah, / that's why I'd call her a <strong>PLANT</strong> person↘. / It's <strong>NOT</strong> really about the plants, / it's the <strong>PATIENCE</strong> — / she just shows up every <strong>DAY</strong> / and ⌣waits for it↘.</div></div>
+          </div>
+        </div></div>
+      <div class="vocab"><span class="tag tag-vocab">词汇包</span><div class="vocab-w">be obsessed with / be packed with / grow from seed / check the soil / turn the pots round / half-dead / move it to a shadier corner / give it a week / come back / look things up / patience / no fuss</div></div>
+    </section>
+    <section class="core" id="core2">
+      <div class="core-h"><span class="cnum">核 2</span><h2>发小阿哲</h2><span class="cnt">2 道题</span></div>
+      <div class="anchor"><span class="anchor-t">记忆锚点</span><code>`A-zhe</code> · <code>same estate</code> · <code>bikes</code> · <code>broke my arm</code> · <code>still there`</code></div>
+      <div class="shared">
+        <div class="shared-h"><span class="tag tag-shared">共享段 2</span><span class="shared-tip">约 60 秒 · 下面这几道题，这一段一字不改，直接背熟</span></div>
+        <div class="line big">We <strong>GREW</strong> up in the same estate in <strong>SHENZHEN</strong>, / so we've basically known each other since we were <strong>FIVE</strong> or <strong>SIX</strong>↘. / What I always <strong>REMEMBER</strong> / is this one <strong>SUMMER</strong> / when we were about <strong>TWELVE</strong> / and we were ⌣riding our <strong>BIKES</strong> round the car park / like we were in some <strong>RACE</strong>↘. / I went round a <strong>CORNER</strong> too fast / and ⌣<strong>FELL</strong> off, / scraped my <strong>KNEE</strong> and actually <strong>BROKE</strong> my <strong>ARM</strong>↘. / And he didn't <strong>PANIC</strong> — / he ⌣<strong>ran</strong> to get my <strong>MUM</strong>, / then ⌣<strong>sat</strong> with me the whole <strong>TIME</strong> / until the ambulance <strong>CAME</strong>, / telling these terrible <strong>JOKES</strong> / so I wouldn't <strong>CRY</strong>↘. / I mean, / he was <strong>SCARED</strong> too, / you could <strong>TELL</strong>, / but he just ⌣<strong>stuck</strong> around↘.</div>
+      </div>
+      <div class="cue-list">
+        <div class="cue">
+          <div class="cue-h"><em>A Friend You Have Known for a Long Time</em><span class="zh">认识很久的朋友</span></div>
+          <div class="cue-grid">
+            <div class="cue-cell"><span class="tag tag-start">开头 · 换</span><div class="line"><strong>Um</strong>, / I'd say my friend <strong>A-ZHE</strong>↘ / — we've been friends since <strong>PRIMARY</strong> school, / so, yeah, / over <strong>FIFTEEN</strong> years now↘. / We don't even live in the same <strong>DISTRICT</strong> anymore↘.</div></div>
+            <div class="cue-cell"><span class="tag tag-end">结尾 · 换</span><div class="line">That's why the friendship <strong>LASTS</strong>, I <strong>GUESS</strong>↘. / It's <strong>NOT</strong> that we talk every <strong>DAY</strong> / — it's that when something <strong>HAPPENS</strong>, / he's still the first one I ⌣<strong>call</strong>↘.</div></div>
+          </div>
+        </div>
+        <div class="cue">
+          <div class="cue-h"><em>A Childhood Friend Who You Remember Well</em><span class="zh">发小</span></div>
+          <div class="cue-grid">
+            <div class="cue-cell"><span class="tag tag-start">开头 · 换</span><div class="line"><strong>Um</strong>, / there's this guy I grew up <strong>WITH</strong>, / <strong>A-ZHE</strong>↘ / — honestly, / I <strong>REMEMBER</strong> him better than half my <strong>CLASSMATES</strong>↘. / We were in the same <strong>BUILDING</strong>↘.</div></div>
+            <div class="cue-cell"><span class="tag tag-end">结尾 · 换</span><div class="line">I think I remember that <strong>DAY</strong> so well / because it was the first time / I realised he was <strong>BRAVE</strong> / even when he was <strong>SCARED</strong>↘. / That's the <strong>KID</strong> I remember↘.</div></div>
+          </div>
+        </div></div>
+      <div class="vocab"><span class="tag tag-vocab">词汇包</span><div class="vocab-w">grow up in the same estate / ride bikes round / go round a corner too fast / fall off / scrape my knee / break my arm / don&#x27;t panic / stick around / you could tell / the first one I call</div></div>
+    </section>
+    <section class="core" id="core3">
+      <div class="core-h"><span class="cnum">核 3</span><h2>英语老师 + 学英语</h2><span class="cnt">4 道题</span></div>
+      <div class="anchor"><span class="anchor-t">记忆锚点</span><code>`Ms. Lin</code> · <code>Grade 8</code> · <code>English</code> · <code>notebook</code> · <code>three languages`</code></div>
+      <div class="shared">
+        <div class="shared-h"><span class="tag tag-shared">共享段 2</span><span class="shared-tip">约 60 秒 · 下面这几道题，这一段一字不改，直接背熟</span></div>
+        <div class="line big">She was my <strong>ENGLISH</strong> teacher in <strong>GRADE</strong> eight↘. / She actually speaks <strong>THREE</strong> <strong>LANGUAGES</strong> herself / and she's the one who ⌣<strong>taught</strong> herself the <strong>OTHER</strong> two / just by ⌣<strong>talking</strong> to people and ⌣<strong>watching</strong> <strong>FILMS</strong>, / never a <strong>TEXTBOOK</strong>↘. / I was <strong>TERRIBLE</strong> at speaking back then — / I could ⌣<strong>read</strong> and ⌣<strong>write</strong> fine, / but the second she ⌣<strong>called</strong> on me / I'd just <strong>FREEZE</strong>↘. / So she started ⌣<strong>staying</strong> back for ten <strong>MINUTES</strong> after <strong>CLASS</strong>, / just the two of us, / and she'd ask me <strong>SILLY</strong> little <strong>QUESTIONS</strong> / about my <strong>DAY</strong>, / and ⌣<strong>correct</strong> me <strong>GENTLY</strong>, / never making me feel <strong>STUPID</strong>↘. / And she gave me this <strong>NOTEBOOK</strong> / to write three <strong>SENTENCES</strong> every <strong>NIGHT</strong> / about whatever I'd <strong>DONE</strong>, / which I actually kept <strong>DOING</strong> for about a <strong>YEAR</strong>↘. / Slowly I stopped being <strong>AFRAID</strong> of opening my <strong>MOUTH</strong>↘.</div>
+      </div>
+      <div class="cue-list">
+        <div class="cue">
+          <div class="cue-h"><em>A Teacher Who Influenced You</em><span class="zh">影响的老师</span></div>
+          <div class="cue-grid">
+            <div class="cue-cell"><span class="tag tag-start">开头 · 换</span><div class="line"><strong>Um</strong>, / <strong>MS.</strong> Lin, / my English teacher in middle <strong>SCHOOL</strong>↘ / — she's the one who basically <strong>CHANGED</strong> my <strong>ATTITUDE</strong>↘.</div></div>
+            <div class="cue-cell"><span class="tag tag-end">结尾 · 换</span><div class="line">She <strong>INFLUENCED</strong> me / because she made me <strong>BELIEVE</strong> / I could actually <strong>SPEAK</strong> the language, / not just pass <strong>EXAMS</strong>↘. / I still write in English because of <strong>HER</strong>↘.</div></div>
+          </div>
+        </div>
+        <div class="cue">
+          <div class="cue-h"><em>A Skill You Learned</em><span class="zh">学会的技能</span></div>
+          <div class="cue-grid">
+            <div class="cue-cell"><span class="tag tag-start">开头 · 换</span><div class="line"><strong>Um</strong>, / probably <strong>SPEAKING</strong> English / without being <strong>TERRIFIED</strong> of it↘. / It sounds <strong>SMALL</strong>, / but for me it was a <strong>BIG</strong> deal↘.</div></div>
+            <div class="cue-cell"><span class="tag tag-end">结尾 · 换</span><div class="line">It <strong>TOOK</strong> about a <strong>YEAR</strong>, / and I'm <strong>STILL</strong> not perfect, / but now I can ⌣<strong>talk</strong> to people without ⌣<strong>freezing</strong>↘. / That's the skill I'm most <strong>GLAD</strong> I learned↘.</div></div>
+          </div>
+        </div>
+        <div class="cue">
+          <div class="cue-h"><em>A Thing You Did to Learn Another Language</em><span class="zh">语言学习经历</span></div>
+          <div class="cue-grid">
+            <div class="cue-cell"><span class="tag tag-start">开头 · 换</span><div class="line"><strong>Um</strong>, / I kept a little <strong>ENGLISH</strong> diary↘ / — three <strong>SENTENCES</strong> a night, / nothing <strong>FANCY</strong>↘. / I started it in <strong>GRADE</strong> eight↘.</div></div>
+            <div class="cue-cell"><span class="tag tag-end">结尾 · 换</span><div class="line">What I <strong>LEARNED</strong> / wasn't just <strong>VOCAB</strong> / — it was getting <strong>USED</strong> to ⌣<strong>making</strong> mistakes / and ⌣<strong>carrying</strong> on↘. / That's what stuck with <strong>ME</strong>↘.</div></div>
+          </div>
+        </div>
+        <div class="cue">
+          <div class="cue-h"><em>A Person Who Is Good at Learning Languages</em><span class="zh">擅长学语言的人</span></div>
+          <div class="cue-grid">
+            <div class="cue-cell"><span class="tag tag-start">开头 · 换</span><div class="line"><strong>Um</strong>, / that's <strong>MS.</strong> Lin, / my <strong>ENGLISH</strong> teacher in middle <strong>SCHOOL</strong>↘ / — she speaks <strong>THREE</strong> languages / and she's the one who got me into <strong>SPEAKING</strong>↘.</div></div>
+            <div class="cue-cell"><span class="tag tag-end">结尾 · 换</span><div class="line">What I <strong>ADMIRE</strong> / is that she didn't ⌣<strong>learn</strong> from <strong>BOOKS</strong> — / she just ⌣<strong>talked</strong> to <strong>PEOPLE</strong>, / made <strong>MISTAKES</strong>, / and kept <strong>GOING</strong>↘. / She basically <strong>TAUGHT</strong> me how to ⌣<strong>learn</strong> a language, / not just <strong>ENGLISH</strong>↘.</div></div>
+          </div>
+        </div></div>
+      <div class="vocab"><span class="tag tag-vocab">词汇包</span><div class="vocab-w">three languages / teach herself / by talking to people / freeze / call on me / stay back after class / correct me gently / make me feel stupid / keep doing it / stop being afraid of / open my mouth / get used to making mistakes / carry on</div></div>
+    </section>
+    <section class="core" id="core4">
+      <div class="core-h"><span class="cnum">核 4</span><h2>表哥的小公司</h2><span class="cnt">2 道题</span></div>
+      <div class="anchor"><span class="anchor-t">记忆锚点</span><code>`cousin</code> · <code>design studio</code> · <code>six people</code> · <code>clients</code> · <code>word of mouth`</code></div>
+      <div class="shared">
+        <div class="shared-h"><span class="tag tag-shared">共享段 2</span><span class="shared-tip">约 60 秒 · 下面这几道题，这一段一字不改，直接背熟</span></div>
+        <div class="line big">My <strong>COUSIN</strong> runs a small <strong>DESIGN</strong> studio in <strong>SHENZHEN</strong>↘. / It's <strong>NOT</strong> a big firm — / just <strong>SIX</strong> people in a converted <strong>APARTMENT</strong>, / doing <strong>BRANDING</strong> and <strong>PACKAGING</strong> for small <strong>FOOD</strong> companies↘. / What's <strong>IMPRESSIVE</strong> / is that they've been <strong>FULLY</strong> booked for the last two <strong>YEARS</strong>, / and they never <strong>ADVERTISE</strong>↘. / Clients just ⌣<strong>come</strong> through <strong>WORD</strong> of <strong>MOUTH</strong> / because he actually <strong>LISTENS</strong> — / he'll ⌣<strong>spend</strong> a whole <strong>MEETING</strong> / asking about your <strong>PRODUCT</strong> / before he draws <strong>ANYTHING</strong>↘. / And he pays everyone <strong>ON</strong> time, / which sounds <strong>BORING</strong>, / but in this <strong>INDUSTRY</strong> it's <strong>RARE</strong>↘. / Last year they even ⌣<strong>hired</strong> two more <strong>DESIGNERS</strong>↘.</div>
+      </div>
+      <div class="cue-list">
+        <div class="cue">
+          <div class="cue-h"><em>A Person You Know Who Has a Successful Business</em><span class="zh">成功商业</span></div>
+          <div class="cue-grid">
+            <div class="cue-cell"><span class="tag tag-start">开头 · 换</span><div class="line"><strong>Um</strong>, / my <strong>COUSIN</strong>, / who runs a small <strong>DESIGN</strong> studio in <strong>SHENZHEN</strong>↘. / I <strong>KNOW</strong> about it / because my aunt's always ⌣<strong>showing</strong> us his <strong>WORK</strong>↘.</div></div>
+            <div class="cue-cell"><span class="tag tag-end">结尾 · 换</span><div class="line">To me it's <strong>SUCCESSFUL</strong> / not because it's <strong>HUGE</strong> / but because it's <strong>STEADY</strong> / and people actually ⌣<strong>trust</strong> him↘. / That's <strong>REAL</strong> success, I think↘.</div></div>
+          </div>
+        </div>
+        <div class="cue">
+          <div class="cue-h"><em>A Person Who Works in a Successful Company</em><span class="zh">成功公司工作</span></div>
+          <div class="cue-grid">
+            <div class="cue-cell"><span class="tag tag-start">开头 · 换</span><div class="line"><strong>Um</strong>, / my <strong>COUSIN</strong> — / he <strong>WORKS</strong> at a small design <strong>STUDIO</strong>, / as the <strong>FOUNDER</strong> and creative <strong>DIRECTOR</strong>↘. / He's been doing it for about four <strong>YEARS</strong>↘.</div></div>
+            <div class="cue-cell"><span class="tag tag-end">结尾 · 换</span><div class="line">I <strong>ADMIRE</strong> his <strong>JOB</strong> / because he's built something / that lets the whole <strong>TEAM</strong> do <strong>GOOD</strong> work / without burning <strong>OUT</strong>↘. / It looks like a <strong>DECENT</strong> way to work↘.</div></div>
+          </div>
+        </div></div>
+      <div class="vocab"><span class="tag tag-vocab">词汇包</span><div class="vocab-w">run a studio / converted apartment / branding and packaging / fully booked / word of mouth / spend a meeting asking about / pay on time / in this industry / hire / founder / creative director / burn out</div></div>
+    </section>
+    <section class="core" id="core5">
+      <div class="core-h"><span class="cnum">核 5</span><h2>安静图书馆 + 一本动物故事书</h2><span class="cnt">4 道题</span></div>
+      <div class="anchor"><span class="anchor-t">记忆锚点</span><code>`library</code> · <code>corner</code> · <code>Charlotte&#x27;s Web</code> · <code>pig</code> · <code>quiet`</code></div>
+      <div class="shared">
+        <div class="shared-h"><span class="tag tag-shared">共享段 2</span><span class="shared-tip">约 60 秒 · 下面这几道题，这一段一字不改，直接背熟</span></div>
+        <div class="line big">There's this <strong>QUIET</strong> corner on the <strong>THIRD</strong> floor of the city <strong>LIBRARY</strong>, / right by the <strong>WINDOW</strong>, / with one <strong>WOODEN</strong> table and about <strong>FOUR</strong> chairs↘. / I <strong>USUALLY</strong> go on <strong>SUNDAY</strong> afternoons, / when it's almost <strong>EMPTY</strong>, / and I just ⌣<strong>sit</strong> there for two or three <strong>HOURS</strong> / reading or doing <strong>WORK</strong>↘. / The book that really <strong>STUCK</strong> with me / I actually <strong>FINISHED</strong> there — / it was <strong><em>Charlotte's Web</em></strong>, / about a <strong>PIG</strong> called <strong>Wilbur</strong> / and a <strong>SPIDER</strong> called <strong>Charlotte</strong> / who ⌣<strong>saves</strong> his <strong>LIFE</strong> by ⌣<strong>writing</strong> words into her <strong>WEB</strong>↘. / I know it sounds like a <strong>KIDS'</strong> book, / but the <strong>PART</strong> where Charlotte ⌣<strong>dies</strong> / after laying her <strong>EGGS</strong> / genuinely made me <strong>CRY</strong>↘. / It's the <strong>ONLY</strong> book I've ever read / where a <strong>SPIDER</strong> felt like a real <strong>FRIEND</strong>↘.</div>
+      </div>
+      <div class="cue-list">
+        <div class="cue">
+          <div class="cue-h"><em>A Quiet Place You Like</em><span class="zh">安静地方</span></div>
+          <div class="cue-grid">
+            <div class="cue-cell"><span class="tag tag-start">开头 · 换</span><div class="line"><strong>Um</strong>, / it's a <strong>CORNER</strong> in the city <strong>LIBRARY</strong>, / on the <strong>THIRD</strong> floor↘. / I go pretty much every <strong>SUNDAY</strong> / when I have nothing <strong>ON</strong>↘.</div></div>
+            <div class="cue-cell"><span class="tag tag-end">结尾 · 换</span><div class="line">I like it / because it's <strong>QUIET</strong> without being <strong>DEAD</strong> — / you can hear pages ⌣<strong>turning</strong>, / and nobody's ⌣<strong>talking</strong> on the <strong>PHONE</strong>↘. / It just lets me <strong>THINK</strong>↘.</div></div>
+          </div>
+        </div>
+        <div class="cue">
+          <div class="cue-h"><em>A Place You Would Like to Visit in Your Free Time</em><span class="zh">空闲想去的地方</span></div>
+          <div class="cue-grid">
+            <div class="cue-cell"><span class="tag tag-start">开头 · 换</span><div class="line"><strong>Um</strong>, / honestly, / the first place I'd <strong>GO</strong> / with a free <strong>AFTERNOON</strong> / is that <strong>CORNER</strong> of the city <strong>LIBRARY</strong>↘.</div></div>
+            <div class="cue-cell"><span class="tag tag-end">结尾 · 换</span><div class="line">It's <strong>NOT</strong> exciting or <strong>ANYTHING</strong>, / but I'd ⌣<strong>pick</strong> it over a <strong>MALL</strong> every <strong>TIME</strong>↘. / I always leave feeling a bit <strong>CALMER</strong> than when I ⌣<strong>walked</strong> in↘.</div></div>
+          </div>
+        </div>
+        <div class="cue">
+          <div class="cue-h"><em>A Book That Impressed You</em><span class="zh">印象深刻的书</span></div>
+          <div class="cue-grid">
+            <div class="cue-cell"><span class="tag tag-start">开头 · 换</span><div class="line"><strong>Um</strong>, / <strong><em>Charlotte's Web</em></strong>↘ / — I read it a couple of <strong>YEARS</strong> ago / in the city <strong>LIBRARY</strong>↘. / I'd seen the <strong>FILM</strong> as a <strong>KID</strong>, / but I'd never read the <strong>BOOK</strong>↘.</div></div>
+            <div class="cue-cell"><span class="tag tag-end">结尾 · 换</span><div class="line">What <strong>IMPRESSED</strong> me / is that it's written so <strong>SIMPLY</strong>, / yet it hits <strong>HARD</strong>↘. / A <strong>SPIDER</strong> being <strong>BRAVE</strong> and <strong>LOYAL</strong> / shouldn't make me <strong>CRY</strong>, / but it <strong>DID</strong>↘.</div></div>
+          </div>
+        </div>
+        <div class="cue">
+          <div class="cue-h"><em>A Story You Like That Has Animals in It</em><span class="zh">动物故事</span></div>
+          <div class="cue-grid">
+            <div class="cue-cell"><span class="tag tag-start">开头 · 换</span><div class="line"><strong>Um</strong>, / I'd go with <strong><em>Charlotte's Web</em></strong>↘ / — it's about a <strong>PIG</strong> and a <strong>SPIDER</strong>, / and I first read it at the <strong>LIBRARY</strong>↘.</div></div>
+            <div class="cue-cell"><span class="tag tag-end">结尾 · 换</span><div class="line">I <strong>LOVE</strong> it / because the animals aren't just <strong>CUTE</strong> — / they're <strong>LOYAL</strong>, they're <strong>SCARED</strong>, / they <strong>SACRIFICE</strong> things for each <strong>OTHER</strong>↘. / It's a <strong>KIDS'</strong> story / about some pretty <strong>ADULT</strong> feelings↘.</div></div>
+          </div>
+        </div></div>
+      <div class="vocab"><span class="tag tag-vocab">词汇包</span><div class="vocab-w">quiet corner / by the window / almost empty / sit for hours / stick with me / save his life / write words into her web / lay her eggs / genuinely made me cry / feel like a real friend / hit hard / loyal / sacrifice</div></div>
+    </section>
+    <section class="core" id="core6">
+      <div class="core-h"><span class="cnum">核 6</span><h2>北京博物馆</h2><span class="cnt">2 道题</span></div>
+      <div class="anchor"><span class="anchor-t">记忆锚点</span><code>`Beijing</code> · <code>school trip</code> · <code>bronze</code> · <code>placards</code> · <code>go back alone`</code></div>
+      <div class="shared">
+        <div class="shared-h"><span class="tag tag-shared">共享段 2</span><span class="shared-tip">约 60 秒 · 下面这几道题，这一段一字不改，直接背熟</span></div>
+        <div class="line big">It was this big <strong>NATIONAL</strong> museum in <strong>BEIJING</strong>, / on a <strong>SCHOOL</strong> trip, / so I must've been about <strong>FIFTEEN</strong>↘. / We walked through, / like, <strong>ENDLESS</strong> halls of <strong>BRONZE</strong> vessels and old <strong>COINS</strong>, / with a teacher ⌣<strong>reading</strong> out <strong>DATES</strong> from the <strong>PLACARDS</strong>↘. / After the first <strong>HOUR</strong> / everything ⌣<strong>started</strong> to <strong>BLUR</strong> together — / "this is a <strong>BOWL</strong> from 1200 BC, / and this is another <strong>BOWL</strong> from 1100 BC" — / and I had <strong>ZERO</strong> <strong>CONTEXT</strong> for any of it↘. / The one thing that <strong>DID</strong> stop me / was this huge <strong>BRONZE</strong> <strong>DING</strong>, / a ceremonial <strong>POT</strong>, / with this <strong>INTRICATE</strong> pattern of <strong>FACES</strong> around the <strong>RIM</strong>↘. / I remember just ⌣<strong>standing</strong> there / thinking, / "someone actually <strong>MADE</strong> this <strong>THOUSAND</strong> years ago"↘.</div>
+      </div>
+      <div class="cue-list">
+        <div class="cue">
+          <div class="cue-h"><em>A Place You Went to Where You Remember Feeling Bored</em><span class="zh">无聊地方</span></div>
+          <div class="cue-grid">
+            <div class="cue-cell"><span class="tag tag-start">开头 · 换</span><div class="line"><strong>Oh</strong>, / this is a slightly <strong>AWKWARD</strong> one — / a big <strong>MUSEUM</strong> in <strong>BEIJING</strong>, / on a <strong>SCHOOL</strong> trip↘.</div></div>
+            <div class="cue-cell"><span class="tag tag-end">结尾 · 换</span><div class="line">I was <strong>BORED</strong> / partly because I had no <strong>CONTEXT</strong>, / but mostly because on a school trip / you can't ⌣<strong>wander</strong> off / and look at the one thing you actually <strong>LIKE</strong>↘. / Funny thing is, / I went back <strong>ALONE</strong> later / with an audio <strong>GUIDE</strong> / and <strong>LOVED</strong> it↘.</div></div>
+          </div>
+        </div>
+        <div class="cue">
+          <div class="cue-h"><em>A Place You Visited That Impressed You</em><span class="zh">印象深刻的旅行地</span></div>
+          <div class="cue-grid">
+            <div class="cue-cell"><span class="tag tag-start">开头 · 换</span><div class="line"><strong>Um</strong>, / the place that really <strong>IMPRESSED</strong> me / was a big <strong>MUSEUM</strong> in <strong>BEIJING</strong>↘. / I went on a school trip at <strong>FIFTEEN</strong>, / and then went back on my <strong>OWN</strong> a few years later↘.</div></div>
+            <div class="cue-cell"><span class="tag tag-end">结尾 · 换</span><div class="line">What <strong>IMPRESSED</strong> me / was that <strong>BRONZE</strong> pot with the <strong>FACES</strong> round the <strong>RIM</strong> — / the sheer <strong>SKILL</strong> of it, / made <strong>THOUSANDS</strong> of years ago↘. / The first time I was too <strong>YOUNG</strong> for it; / the second time it completely ⌣<strong>got</strong> me↘.</div></div>
+          </div>
+        </div></div>
+      <div class="vocab"><span class="tag tag-vocab">词汇包</span><div class="vocab-w">national museum / school trip / endless halls / bronze vessels / read out dates from the placards / blur together / zero context / ceremonial pot / intricate pattern / around the rim / wander off / audio guide / the sheer skill of it</div></div>
+    </section>
+    <section class="core" id="core7">
+      <div class="core-h"><span class="cnum">核 7</span><h2>暴雨取消徒步</h2><span class="cnt">3 道题</span></div>
+      <div class="anchor"><span class="anchor-t">记忆锚点</span><code>`hiking</code> · <code>storm</code> · <code>scrap</code> · <code>board games</code> · <code>relieved`</code></div>
+      <div class="shared">
+        <div class="shared-h"><span class="tag tag-shared">共享段 2</span><span class="shared-tip">约 60 秒 · 下面这几道题，这一段一字不改，直接背熟</span></div>
+        <div class="line big">Last <strong>SUMMER</strong>, / I'd planned a two-<strong>DAY</strong> hiking trip / with two <strong>FRIENDS</strong> — / we'd ⌣<strong>booked</strong> a little <strong>GUESTHOUSE</strong>, / ⌣<strong>sorted</strong> out the <strong>BUS</strong> tickets, / ⌣<strong>packed</strong> all our <strong>GEAR</strong>↘. / Then, / <strong>LITERALLY</strong> the <strong>NIGHT</strong> before, / there was this huge <strong>STORM</strong> <strong>WARNING</strong>, / and the mountain <strong>TRAIL</strong> was <strong>CLOSED</strong> for <strong>SAFETY</strong> reasons↘. / So we had to <strong>SCRAP</strong> the whole thing at about <strong>NINE</strong> p.m.↘. / We just ⌣<strong>improvised</strong> — / got together at someone's <strong>APARTMENT</strong> the next <strong>MORNING</strong>, / ⌣<strong>ordered</strong> too much <strong>TAKEAWAY</strong>, / ⌣<strong>played</strong> <strong>BOARD</strong> games, / and when the <strong>RAIN</strong> stopped / we ⌣<strong>went</strong> to this free <strong>PARK</strong> nearby / and just ⌣<strong>walked</strong> around / talking <strong>RUBBISH</strong> for an <strong>HOUR</strong>↘. / One of my friends was really <strong>DOWN</strong> about it, / so I kept ⌣<strong>telling</strong> him jokes / and getting him ⌣<strong>involved</strong> in the <strong>GAME</strong> / till he ⌣<strong>cheered</strong> up↘. / We actually ⌣<strong>laughed</strong> a lot <strong>MORE</strong> than we would have on the <strong>HIKE</strong>↘.</div>
+      </div>
+      <div class="cue-list">
+        <div class="cue">
+          <div class="cue-h"><em>A Time When You Had to Change a Plan You Had Made</em><span class="zh">改变计划</span></div>
+          <div class="cue-grid">
+            <div class="cue-cell"><span class="tag tag-start">开头 · 换</span><div class="line"><strong>Um</strong>, / let me <strong>THINK</strong>... / okay, / last <strong>SUMMER</strong>, / I'd planned a <strong>HIKING</strong> trip with two <strong>FRIENDS</strong>↘.</div></div>
+            <div class="cue-cell"><span class="tag tag-end">结尾 · 换</span><div class="line">At <strong>FIRST</strong> I was properly <strong>ANNOYED</strong>, / I'd spent <strong>AGES</strong> checking the <strong>ROUTE</strong>↘. / But by the end of the <strong>DAY</strong> / I was kind of <strong>RELIEVED</strong> — / nobody got <strong>HURT</strong>, / and we still spent the <strong>WEEKEND</strong> together↘. / The plan was just an <strong>EXCUSE</strong> to see them↘.</div></div>
+          </div>
+        </div>
+        <div class="cue">
+          <div class="cue-h"><em>A Special Day Out That Cost Little Money</em><span class="zh">花费甚少的外出日</span></div>
+          <div class="cue-grid">
+            <div class="cue-cell"><span class="tag tag-start">开头 · 换</span><div class="line"><strong>Um</strong>, / it was this <strong>LAST</strong>-minute day out / with two <strong>FRIENDS</strong>, / after our hiking trip got <strong>CANCELLED</strong>↘. / We barely spent <strong>ANYTHING</strong>↘.</div></div>
+            <div class="cue-cell"><span class="tag tag-end">结尾 · 换</span><div class="line">It was <strong>SPECIAL</strong> but <strong>CHEAP</strong> / because we didn't <strong>NEED</strong> to spend money / to have a good <strong>TIME</strong> — / just <strong>TAKEAWAY</strong>, board games and a <strong>WALK</strong>↘. / Honestly it was <strong>BETTER</strong> than the trip we'd <strong>PLANNED</strong>↘.</div></div>
+          </div>
+        </div>
+        <div class="cue">
+          <div class="cue-h"><em>A Time You Helped Someone</em><span class="zh">帮助别人</span></div>
+          <div class="cue-grid">
+            <div class="cue-cell"><span class="tag tag-start">开头 · 换</span><div class="line"><strong>Um</strong>, / one of my <strong>FRIENDS</strong> was really <strong>DOWN</strong> / after a plan we'd been ⌣<strong>looking</strong> forward to fell <strong>THROUGH</strong>↘. / It was last <strong>SUMMER</strong>↘.</div></div>
+            <div class="cue-cell"><span class="tag tag-end">结尾 · 换</span><div class="line">I didn't really do anything <strong>BIG</strong> / — I just ⌣<strong>kept</strong> him <strong>TALKING</strong>, / ⌣<strong>got</strong> him into the <strong>GAME</strong>, / and didn't let him ⌣<strong>sit</strong> there feeling <strong>SORRY</strong> for himself↘. / By the evening he was <strong>LAUGHING</strong> again, / which made me feel <strong>GOOD</strong>↘.</div></div>
+          </div>
+        </div></div>
+      <div class="vocab"><span class="tag tag-vocab">词汇包</span><div class="vocab-w">plan a trip / book a guesthouse / sort out tickets / pack gear / storm warning / trail closed for safety / scrap the plan / improvise / feel down / get him involved / cheer up / cheer sb up / fall through / barely spend anything</div></div>
+    </section>
+    <section class="core" id="core8">
+      <div class="core-h"><span class="cnum">核 8</span><h2>早起赶路 + 堵车 + 手机故障</h2><span class="cnt">4 道题</span></div>
+      <div class="anchor"><span class="anchor-t">记忆锚点</span><code>`5 a.m.</code> · <code>airport</code> · <code>app crashed</code> · <code>jam</code> · <code>no reply`</code></div>
+      <div class="shared">
+        <div class="shared-h"><span class="tag tag-shared">共享段 2</span><span class="shared-tip">约 60 秒 · 下面这几道题，这一段一字不改，直接背熟</span></div>
+        <div class="line big">It was a <strong>SATURDAY</strong> and I had to be at the <strong>AIRPORT</strong> by <strong>EIGHT</strong>, / so I got up at <strong>FIVE</strong> — / honestly, / the <strong>ALARM</strong> felt like it went off in the <strong>MIDDLE</strong> of the <strong>NIGHT</strong>↘. / I ⌣<strong>grabbed</strong> a <strong>JACKET</strong>, ⌣<strong>checked</strong> the <strong>MAP</strong> app, / and it said the <strong>ROAD</strong> was <strong>CLEAR</strong>, / so I left in plenty of <strong>TIME</strong>↘. / Except about twenty <strong>MINUTES</strong> in, / the <strong>APP</strong> just <strong>FROZE</strong> — / ⌣<strong>kept</strong> spinning and <strong>REFUSING</strong> to ⌣<strong>load</strong>, / and my <strong>PHONE</strong> was down to <strong>NINE</strong> per <strong>CENT</strong>↘. / Then the <strong>TRAFFIC</strong> ⌣<strong>stopped</strong> <strong>DEAD</strong> — / some <strong>ACCIDENT</strong> on the <strong>HIGHWAY</strong>, / and we just ⌣<strong>sat</strong> there for over an <strong>HOUR</strong>, / barely ⌣<strong>moving</strong> a <strong>METRE</strong>↘. / I ⌣<strong>sent</strong> my friend a <strong>MESSAGE</strong> saying / "I'm gonna be <strong>LATE</strong>," / and then ⌣<strong>stared</strong> at the <strong>SCREEN</strong> / waiting for a <strong>REPLY</strong> / that took nearly <strong>FORTY</strong> <strong>MINUTES</strong> to ⌣<strong>come</strong> through↘. / I ended up ⌣<strong>asking</strong> a <strong>TAXI</strong> driver for <strong>DIRECTIONS</strong> / and ⌣<strong>made</strong> it just in <strong>TIME</strong>↘.</div>
+      </div>
+      <div class="cue-list">
+        <div class="cue">
+          <div class="cue-h"><em>A Time When You Had to Get Up Very Early</em><span class="zh">早起</span></div>
+          <div class="cue-grid">
+            <div class="cue-cell"><span class="tag tag-start">开头 · 换</span><div class="line"><strong>Um</strong>, / there was this <strong>SATURDAY</strong> / I had to get up at <strong>FIVE</strong> a.m. / for a <strong>FLIGHT</strong>↘. / I'm <strong>NOT</strong> a morning person at <strong>ALL</strong>↘.</div></div>
+            <div class="cue-cell"><span class="tag tag-end">结尾 · 换</span><div class="line">I felt <strong>MISERABLE</strong> for the first half an <strong>HOUR</strong>, / honestly — / I was still half <strong>ASLEEP</strong>↘. / But once I was on the <strong>PLANE</strong>, / I was kind of <strong>GLAD</strong>, / 'cause the <strong>AIRPORT</strong> was <strong>EMPTY</strong> and the <strong>FLIGHT</strong> was <strong>SMOOTH</strong>↘.</div></div>
+          </div>
+        </div>
+        <div class="cue">
+          <div class="cue-h"><em>A Time When You Were Stuck in a Traffic Jam for a Very Long Time</em><span class="zh">堵车</span></div>
+          <div class="cue-grid">
+            <div class="cue-cell"><span class="tag tag-start">开头 · 换</span><div class="line"><strong>Um</strong>, / it was on the <strong>HIGHWAY</strong> to the <strong>AIRPORT</strong>, / a <strong>SATURDAY</strong> <strong>MORNING</strong>↘. / There'd been an <strong>ACCIDENT</strong>, / and we barely ⌣<strong>moved</strong> for over an <strong>HOUR</strong>↘.</div></div>
+            <div class="cue-cell"><span class="tag tag-end">结尾 · 换</span><div class="line">I got <strong>FRUSTRATED</strong> at <strong>FIRST</strong>, / but I ⌣<strong>listened</strong> to a <strong>PODCAST</strong> / and ⌣<strong>called</strong> my <strong>MUM</strong>, / so it wasn't a total <strong>WASTE</strong>↘. / Still, / I'd <strong>HATE</strong> to do that every <strong>DAY</strong>↘.</div></div>
+          </div>
+        </div>
+        <div class="cue">
+          <div class="cue-h"><em>A Time When You Wrote a Message and Had to Wait a Long Time for a Reply</em><span class="zh">等回复</span></div>
+          <div class="cue-grid">
+            <div class="cue-cell"><span class="tag tag-start">开头 · 换</span><div class="line"><strong>Um</strong>, / I ⌣<strong>wrote</strong> to a <strong>FRIEND</strong> on my way to the <strong>AIRPORT</strong> / because I knew I'd be <strong>LATE</strong>↘. / It was just a quick <strong>"I'm stuck"</strong> sort of <strong>MESSAGE</strong>↘.</div></div>
+            <div class="cue-cell"><span class="tag tag-end">结尾 · 换</span><div class="line">The <strong>WAIT</strong> was the <strong>WORST</strong> part — / nearly <strong>FORTY</strong> <strong>MINUTES</strong>, / with my <strong>BATTERY</strong> ⌣<strong>dying</strong>, / just ⌣<strong>refreshing</strong> the <strong>CHAT</strong>↘. / When he finally ⌣<strong>replied</strong> it was just "<strong>OK</strong>," / which felt a bit <strong>ANTI-CLIMACTIC</strong>, / honestly↘.</div></div>
+          </div>
+        </div>
+        <div class="cue">
+          <div class="cue-h"><em>A Problem You Had With Some Technology</em><span class="zh">科技问题</span></div>
+          <div class="cue-grid">
+            <div class="cue-cell"><span class="tag tag-start">开头 · 换</span><div class="line"><strong>Um</strong>, / it was my <strong>MAP</strong> app, / on the way to the <strong>AIRPORT</strong>↘. / I <strong>RELIE</strong> on it completely, / so when it ⌣<strong>froze</strong> / I didn't know <strong>WHERE</strong> to <strong>TURN</strong>↘.</div></div>
+            <div class="cue-cell"><span class="tag tag-end">结尾 · 换</span><div class="line">I felt <strong>HELPLESS</strong> for a <strong>MINUTE</strong>, / 'cause I'd ⌣<strong>forgotten</strong> how to read a <strong>REAL</strong> <strong>MAP</strong>↘. / In the end a <strong>TAXI</strong> driver ⌣<strong>pointed</strong> me the right <strong>WAY</strong>↘. / It reminded me not to ⌣<strong>trust</strong> my <strong>PHONE</strong> with <strong>EVERYTHING</strong>↘.</div></div>
+          </div>
+        </div></div>
+      <div class="vocab"><span class="tag tag-vocab">词汇包</span><div class="vocab-w">alarm go off / in the middle of the night / grab a jacket / the road is clear / plenty of time / the app froze / keep spinning / refuse to load / down to nine per cent / traffic stopped dead / barely move a metre / stare at the screen / refresh the chat / come through / anti-climactic / rely on / feel helpless / point sb the right way</div></div>
+    </section>
+    <section class="core" id="core9">
+      <div class="core-h"><span class="cnum">核 9</span><h2>组织校运会</h2><span class="cnt">4 道题</span></div>
+      <div class="anchor"><span class="anchor-t">记忆锚点</span><code>`sports day</code> · <code>committee</code> · <code>sign-up</code> · <code>rain</code> · <code>cheering`</code></div>
+      <div class="shared">
+        <div class="shared-h"><span class="tag tag-shared">共享段 2</span><span class="shared-tip">约 60 秒 · 下面这几道题，这一段一字不改，直接背熟</span></div>
+        <div class="line big">Two years <strong>AGO</strong> I was on the <strong>STUDENT</strong> committee / organising our school <strong>SPORTS</strong> <strong>DAY</strong>↘. / My <strong>JOB</strong> was the <strong>SIGN-UP</strong> — / getting about <strong>EIGHTY</strong> people ⌣<strong>signed</strong> up for <strong>RACES</strong> and <strong>RELAYS</strong>, / chasing them for <strong>SIZES</strong>, / making <strong>LISTS</strong> on a <strong>SPREADSHEET</strong>↘. / The <strong>WEEK</strong> of the event it ⌣<strong>rained</strong> on the <strong>Thursday</strong>, / so we had to ⌣<strong>move</strong> the <strong>TRACK</strong> events to the <strong>INDOOR</strong> <strong>HALL</strong>, / and reprint all the <strong>NUMBERS</strong> and <strong>SCHEDULES</strong> over<strong>NIGHT</strong>↘. / There were about <strong>SIX</strong> of us in the <strong>GROUP</strong>, / and honestly we <strong>ARGUED</strong> a bit / about who was doing <strong>WHAT</strong>↘. / But on the <strong>DAY</strong> itself / everyone just ⌣<strong>pulled</strong> their <strong>WEIGHT</strong> — / I was ⌣<strong>handing</strong> out <strong>BIBS</strong> and ⌣<strong>shouting</strong> at the <strong>FINISH</strong> <strong>LINE</strong>, / and by the <strong>AFTERNOON</strong> the whole <strong>HALL</strong> was ⌣<strong>cheering</strong> so <strong>LOUD</strong> / you could barely hear the <strong>WHISTLE</strong>↘. / Not a single <strong>RACE</strong> was <strong>MISSED</strong>↘.</div>
+      </div>
+      <div class="cue-list">
+        <div class="cue">
+          <div class="cue-h"><em>A Time When You Organized a Happy Event Successfully</em><span class="zh">组织快乐活动</span></div>
+          <div class="cue-grid">
+            <div class="cue-cell"><span class="tag tag-start">开头 · 换</span><div class="line"><strong>Um</strong>, / I helped organise our school <strong>SPORTS</strong> <strong>DAY</strong>, / two years <strong>AGO</strong>↘. / It was a <strong>BIG</strong> deal at our <strong>SCHOOL</strong>↘.</div></div>
+            <div class="cue-cell"><span class="tag tag-end">结尾 · 换</span><div class="line">It was <strong>SUCCESSFUL</strong> / because nobody <strong>PANICKED</strong> when it ⌣<strong>rained</strong> — / we just ⌣<strong>adapted</strong>, / and everyone still had a great <strong>TIME</strong>↘. / Seeing that <strong>HALL</strong> full of people <strong>CHEERING</strong> / was honestly the <strong>BEST</strong> part↘.</div></div>
+          </div>
+        </div>
+        <div class="cue">
+          <div class="cue-h"><em>A Time When You Worked With Other People in a Group</em><span class="zh">团队合作</span></div>
+          <div class="cue-grid">
+            <div class="cue-cell"><span class="tag tag-start">开头 · 换</span><div class="line"><strong>Um</strong>, / it was the <strong>COMMITTEE</strong> for our school <strong>SPORTS</strong> <strong>DAY</strong>, / about <strong>SIX</strong> of us↘. / I was mainly in charge of the <strong>SIGN-UP</strong>↘.</div></div>
+            <div class="cue-cell"><span class="tag tag-end">结尾 · 换</span><div class="line">We <strong>ARGUED</strong> a bit at <strong>FIRST</strong>, / but we learned to ⌣<strong>split</strong> things <strong>CLEARLY</strong> / and ⌣<strong>trust</strong> each other's <strong>JOBS</strong>↘. / In the end it felt like real <strong>TEAMWORK</strong>, / not just <strong>SHARING</strong> the <strong>WORK</strong>↘.</div></div>
+          </div>
+        </div>
+        <div class="cue">
+          <div class="cue-h"><em>An Achievement You Are Proud Of</em><span class="zh">骄傲的成就</span></div>
+          <div class="cue-grid">
+            <div class="cue-cell"><span class="tag tag-start">开头 · 换</span><div class="line"><strong>Um</strong>, / I'd say pulling off our school <strong>SPORTS</strong> <strong>DAY</strong> / when it ⌣<strong>rained</strong> the day <strong>BEFORE</strong>↘. / I was on the <strong>ORGANISING</strong> committee↘.</div></div>
+            <div class="cue-cell"><span class="tag tag-end">结尾 · 换</span><div class="line">I'm <strong>PROUD</strong> of it / because it wasn't <strong>MY</strong> win — / it was a <strong>HUNDRED</strong> people still getting to ⌣<strong>compete</strong> / because we didn't just <strong>GIVE UP</strong>↘. / Not a single <strong>RACE</strong> was <strong>MISSED</strong>↘.</div></div>
+          </div>
+        </div>
+        <div class="cue">
+          <div class="cue-h"><em>A Time When You Watched a Live Sports Event</em><span class="zh">现场体育赛事</span></div>
+          <div class="cue-grid">
+            <div class="cue-cell"><span class="tag tag-start">开头 · 换</span><div class="line"><strong>Um</strong>, / it was our school <strong>SPORTS</strong> <strong>DAY</strong>, / in the <strong>INDOOR</strong> <strong>HALL</strong> / because of the <strong>RAIN</strong>↘. / I was <strong>ORGANISING</strong> it, / so I was right by the <strong>FINISH</strong> <strong>LINE</strong>↘.</div></div>
+            <div class="cue-cell"><span class="tag tag-end">结尾 · 换</span><div class="line">Even though I was <strong>WORKING</strong>, / I still got to <strong>WATCH</strong> the <strong>RELAYS</strong>, / and the <strong>ATMOSPHERE</strong> was <strong>INSANE</strong> — / everyone ⌣<strong>shouting</strong> for their <strong>FRIENDS</strong>↘. / It's <strong>NOT</strong> a <strong>STADIUM</strong>, / but it felt just as <strong>ALIVE</strong>↘.</div></div>
+          </div>
+        </div></div>
+      <div class="vocab"><span class="tag tag-vocab">词汇包</span><div class="vocab-w">student committee / sign-up / sign sb up / chase sb for / spreadsheet / reprint / overnight / argue about who does what / pull one&#x27;s weight / hand out bibs / finish line / cheer so loud / the atmosphere was insane / adapt / give up / not a single race was missed</div></div>
+    </section>
+    <section class="core" id="core10">
+      <div class="core-h"><span class="cnum">核 10</span><h2>决定换专业</h2><span class="cnt">4 道题</span></div>
+      <div class="anchor"><span class="anchor-t">记忆锚点</span><code>`second year</code> · <code>accounting</code> · <code>design</code> · <code>parents</code> · <code>no regrets`</code></div>
+      <div class="shared">
+        <div class="shared-h"><span class="tag tag-shared">共享段 2</span><span class="shared-tip">约 60 秒 · 下面这几道题，这一段一字不改，直接背熟</span></div>
+        <div class="line big">I started <strong>UNIVERSITY</strong> doing <strong>ACCOUNTING</strong>, / mostly because my <strong>PARENTS</strong> thought it was <strong>SAFE</strong>↘. / Halfway through my <strong>SECOND</strong> <strong>YEAR</strong> / I realised I <strong>DREAD</strong>ED every <strong>CLASS</strong>, / and I'd ⌣<strong>spent</strong> my <strong>SPARE</strong> time ⌣<strong>drawing</strong> and doing <strong>DESIGN</strong> projects for the <strong>SOCIETY</strong>↘. / So I ⌣<strong>sat</strong> down with my <strong>DAD</strong> — / that was the <strong>HARDEST</strong> <strong>CONVERSATION</strong>, / because he'd ⌣<strong>assumed</strong> I'd <strong>STAY</strong>↘. / I didn't <strong>SHOUT</strong>, / I just ⌣<strong>showed</strong> him the <strong>PORTFOLIO</strong> I'd been <strong>BUILDING</strong> / and said, / "I'd rather be <strong>POOR</strong> doing something I <strong>LIKE</strong>"↘. / There was a <strong>LONG</strong> <strong>SILENCE</strong>, / and then he just ⌣<strong>said</strong>, / "<strong>FINE</strong>, / but you <strong>FINISH</strong> your <strong>DEGREE</strong>"↘. / I ⌣<strong>switched</strong> to <strong>DESIGN</strong> the next <strong>TERM</strong> / and had to ⌣<strong>redo</strong> a whole <strong>YEAR</strong>↘. / I've <strong>NEVER</strong> <strong>REGRETTED</strong> it↘.</div>
+      </div>
+      <div class="cue-list">
+        <div class="cue">
+          <div class="cue-h"><em>A Decision That Changed Your Life</em><span class="zh">改变人生的决定</span></div>
+          <div class="cue-grid">
+            <div class="cue-cell"><span class="tag tag-start">开头 · 换</span><div class="line"><strong>Um</strong>, / the big one was ⌣<strong>switching</strong> <strong>MAJOR</strong> in my <strong>SECOND</strong> year of <strong>UNIVERSITY</strong>↘. / From <strong>ACCOUNTING</strong> to <strong>DESIGN</strong>↘.</div></div>
+            <div class="cue-cell"><span class="tag tag-end">结尾 · 换</span><div class="line">It <strong>CHANGED</strong> my life / because for the first time / I was doing something I actually ⌣<strong>cared</strong> about / instead of something that just looked <strong>SAFE</strong>↘. / I even ⌣<strong>met</strong> my <strong>CURRENT</strong> <strong>TEAM</strong> through it↘.</div></div>
+          </div>
+        </div>
+        <div class="cue">
+          <div class="cue-h"><em>An Important Decision That You Made</em><span class="zh">重要决定</span></div>
+          <div class="cue-grid">
+            <div class="cue-cell"><span class="tag tag-start">开头 · 换</span><div class="line"><strong>Um</strong>, / I'd say ⌣<strong>changing</strong> my <strong>UNIVERSITY</strong> <strong>MAJOR</strong>, / in my <strong>SECOND</strong> <strong>YEAR</strong>↘. / It wasn't a <strong>SMALL</strong> decision↘.</div></div>
+            <div class="cue-cell"><span class="tag tag-end">结尾 · 换</span><div class="line">It was <strong>IMPORTANT</strong> / because it cost me a whole <strong>YEAR</strong>, / and it was the first time / I ⌣<strong>stood</strong> up to my <strong>PARENTS</strong> / about my own <strong>LIFE</strong>↘. / No <strong>REGRETS</strong> at all↘.</div></div>
+          </div>
+        </div>
+        <div class="cue">
+          <div class="cue-h"><em>A Time When You Changed Your Opinion About Something Important</em><span class="zh">改变想法</span></div>
+          <div class="cue-grid">
+            <div class="cue-cell"><span class="tag tag-start">开头 · 换</span><div class="line"><strong>Um</strong>, / I used to <strong>BELIEVE</strong> / that a <strong>"SAFE"</strong> <strong>DEGREE</strong> was the whole <strong>POINT</strong> of <strong>UNIVERSITY</strong>↘. / Then in my <strong>SECOND</strong> year / I ⌣<strong>changed</strong> my <strong>MIND</strong> completely↘.</div></div>
+            <div class="cue-cell"><span class="tag tag-end">结尾 · 换</span><div class="line">What <strong>CHANGED</strong> me / was realising I was <strong>MISERABLE</strong> / doing something I was <strong>GOOD</strong> at / but didn't <strong>CARE</strong> about↘. / I felt <strong>SCARED</strong> at the <strong>TIME</strong>, / but <strong>FREE</strong> afterwards↘.</div></div>
+          </div>
+        </div>
+        <div class="cue">
+          <div class="cue-h"><em>A Change That You Made Recently</em><span class="zh">近期改变</span></div>
+          <div class="cue-grid">
+            <div class="cue-cell"><span class="tag tag-start">开头 · 换</span><div class="line"><strong>Um</strong>, / well, / the biggest one was ⌣<strong>switching</strong> from <strong>ACCOUNTING</strong> to <strong>DESIGN</strong> / — it's a couple of <strong>YEARS</strong> ago now, / but I still think of it as <strong>RECENT</strong>↘.</div></div>
+            <div class="cue-cell"><span class="tag tag-end">结尾 · 换</span><div class="line">I feel <strong>SO</strong> much more <strong>LIKE</strong> myself / — I'm not ⌣<strong>counting</strong> down the <strong>DAYS</strong> to <strong>GRADUATION</strong> anymore↘. / Even the <strong>RED</strong>O year feels <strong>WORTH</strong> it now↘.</div></div>
+          </div>
+        </div></div>
+      <div class="vocab"><span class="tag tag-vocab">词汇包</span><div class="vocab-w">major / dread every class / spare time / the hardest conversation / assume sb will / rather do sth / a long silence / finish your degree / switch major / redo a year / no regrets / stand up to sb / count down the days / worth it</div></div>
+    </section>
+    <section class="core" id="core11">
+      <div class="core-h"><span class="cnum">核 11</span><h2>WeChat</h2><span class="cnt">2 道题</span></div>
+      <div class="anchor"><span class="anchor-t">记忆锚点</span><code>`WeChat</code> · <code>middle school</code> · <code>family group</code> · <code>mini-programs</code> · <code>voice message`</code></div>
+      <div class="shared">
+        <div class="shared-h"><span class="tag tag-shared">共享段 2</span><span class="shared-tip">约 60 秒 · 下面这几道题，这一段一字不改，直接背熟</span></div>
+        <div class="line big">I started using <strong>WECHAT</strong> in <strong>MIDDLE</strong> <strong>SCHOOL</strong>, / just to ⌣<strong>chat</strong> with <strong>CLASSMATES</strong>↘. / Slowly, / pretty much <strong>EVERYTHING</strong> ⌣<strong>moved</strong> onto it — / ⌣<strong>paying</strong> for stuff, / ⌣<strong>booking</strong> hospital <strong>APPOINTMENTS</strong>, / even the <strong>METRO</strong> QR <strong>CODE</strong>↘. / I use it <strong>CONSTANTLY</strong> now: / in the <strong>MORNING</strong> I ⌣<strong>scan</strong> to get⌣<strong>on</strong> the <strong>BUS</strong>, / at <strong>WORK</strong> we have <strong>GROUP</strong> chats for <strong>EVERYTHING</strong>, / and back <strong>HOME</strong> my <strong>FAMILY</strong> has this <strong>GROUP</strong> / where my <strong>MUM</strong> ⌣<strong>forwards</strong> about <strong>TWENTY</strong> <strong>VIDEOS</strong> a <strong>DAY</strong> — / cooking <strong>TIPS</strong>, <strong>FUNNY</strong> <strong>CATS</strong>, / "<strong>drink</strong> more <strong>WARM</strong> <strong>WATER</strong>" sort of <strong>THINGS</strong>↘. / One <strong>VIDEO</strong> she ⌣<strong>sent</strong> last month / was a <strong>GRANDPA</strong> in his <strong>SEVENTIES</strong> ⌣<strong>doing</strong> a <strong>BACKFLIP</strong> / at a <strong>PARK</strong>, / and I must've ⌣<strong>watched</strong> it about <strong>TEN</strong> <strong>TIMES</strong> / and ⌣<strong>laughed</strong> every single <strong>TIME</strong>↘. / I also ⌣<strong>send</strong> my <strong>GRANDMA</strong> <strong>VOICE</strong> messages / so she can ⌣<strong>listen</strong> whenever she <strong>WAKES</strong> up↘.</div>
+      </div>
+      <div class="cue-list">
+        <div class="cue">
+          <div class="cue-h"><em>A Useful App or Website</em><span class="zh">有用的 App</span></div>
+          <div class="cue-grid">
+            <div class="cue-cell"><span class="tag tag-start">开头 · 换</span><div class="line"><strong>Um</strong>, / <strong>WECHAT</strong>, / yeah — / I know it sounds like the <strong>MOST</strong> <strong>OBVIOUS</strong> answer, / but <strong>HEAR</strong> me <strong>OUT</strong>↘. / It's not just a <strong>MESSAGING</strong> app where I <strong>LIVE</strong>↘.</div></div>
+            <div class="cue-cell"><span class="tag tag-end">结尾 · 换</span><div class="line">It's <strong>USEFUL</strong> / because it <strong>SAVES</strong> you from carrying a <strong>WALLET</strong> / and remembering ten different <strong>PASSWORDS</strong>↘. / But what I <strong>APPRECIATE</strong> more / is that it makes staying in <strong>TOUCH</strong> with my <strong>FAMILY</strong> <strong>EFFORTLESS</strong>↘.</div></div>
+          </div>
+        </div>
+        <div class="cue">
+          <div class="cue-h"><em>An Interesting Video That You Watched on the Internet</em><span class="zh">有趣的视频</span></div>
+          <div class="cue-grid">
+            <div class="cue-cell"><span class="tag tag-start">开头 · 换</span><div class="line"><strong>Um</strong>, / it was a <strong>CLIP</strong> my <strong>MUM</strong> ⌣<strong>forwarded</strong> in our family <strong>GROUP</strong> / about a month <strong>AGO</strong>↘. / I ⌣<strong>watched</strong> it on my <strong>PHONE</strong> at <strong>HOME</strong>↘.</div></div>
+            <div class="cue-cell"><span class="tag tag-end">结尾 · 换</span><div class="line">I found it <strong>INTERESTING</strong> / partly because it's <strong>HILARIOUS</strong>, / but mostly because it's my <strong>GRANDPA</strong>'s <strong>AGE</strong> / doing something I'd be <strong>AFRAID</strong> to <strong>TRY</strong>↘. / It made me think / you're never too <strong>OLD</strong> to be <strong>SILLY</strong>↘.</div></div>
+          </div>
+        </div></div>
+      <div class="vocab"><span class="tag tag-vocab">词汇包</span><div class="vocab-w">move onto / booking appointments / scan to get on the bus / forward videos / cooking tips / backflip / watch it ten times / voice message / listen whenever she wakes up / save sb from / effortless / never too old to</div></div>
+    </section>
+    <section class="core" id="core12">
+      <div class="core-h"><span class="cnum">核 12</span><h2>外婆的节庆食物</h2><span class="cnt">2 道题</span></div>
+      <div class="anchor"><span class="anchor-t">记忆锚点</span><code>`grandma</code> · <code>dumplings</code> · <code>birthday cake</code> · <code>roll the dough</code> · <code>together`</code></div>
+      <div class="shared">
+        <div class="shared-h"><span class="tag tag-shared">共享段 2</span><span class="shared-tip">约 60 秒 · 下面这几道题，这一段一字不改，直接背熟</span></div>
+        <div class="line big">My <strong>GRANDMA</strong> makes the <strong>BEST</strong> <strong>DUMPLINGS</strong> — / and actually <strong>BAKED</strong> my <strong>BIRTHDAY</strong> <strong>CAKE</strong> every single <strong>YEAR</strong> / until I was about <strong>SIXTEEN</strong>↘. / She makes the <strong>DOUGH</strong> herself, / rolls each <strong>WRAPPER</strong> <strong>THIN</strong>, / and the filling's just <strong>PORK</strong>, <strong>CABBAGE</strong>, / a bit of <strong>GINGER</strong> — / nothing <strong>FANCY</strong>↘. / For the <strong>CAKE</strong> it was always a simple <strong>CREAM</strong> one / with <strong>STRAWBERRIES</strong> ⌣<strong>on</strong> top, / and she'd ⌣<strong>write</strong> my <strong>NAME</strong> in <strong>CHOC</strong>OLATE / which always came out a bit <strong>CROOKED</strong>↘. / The best <strong>PART</strong> was never the <strong>FOOD</strong> though — / it was the <strong>TABLE</strong>: / everyone ⌣<strong>sits</strong> round / and ⌣<strong>wraps</strong> dumplings <strong>TOGETHER</strong>, / and mine always come out <strong>WONKY</strong>, / which she <strong>LAUGHS</strong> at every <strong>TIME</strong>↘. / And there's always that one <strong>COIN</strong> she ⌣<strong>hides</strong> ⌣<strong>in</strong> a dumpling / for <strong>LUCK</strong> — / whoever gets it has to make a <strong>WISH</strong>↘.</div>
+      </div>
+      <div class="cue-list">
+        <div class="cue">
+          <div class="cue-h"><em>A Type of Food That You Like to Eat on Special Occasions</em><span class="zh">特别场合的食物</span></div>
+          <div class="cue-grid">
+            <div class="cue-cell"><span class="tag tag-start">开头 · 换</span><div class="line"><strong>Um</strong>, / it's <strong>DUMPLINGS</strong>↘ / — well, / my <strong>GRANDMA</strong>'s dumplings, / to be exact↘. / We eat them on <strong>NEW</strong> <strong>YEAR</strong>, <strong>BIRTHDAYS</strong>, / basically any time the whole <strong>FAMILY</strong>'s ⌣<strong>in</strong> one <strong>PLACE</strong>↘.</div></div>
+            <div class="cue-cell"><span class="tag tag-end">结尾 · 换</span><div class="line">I eat them on special occasions / because it <strong>TASTES</strong> like <strong>FAMILY</strong> / more than it tastes like <strong>FOOD</strong>↘. / Nobody's looking at their <strong>PHONE</strong>, / we're all just making a <strong>MESS</strong> and <strong>TALKING</strong>↘.</div></div>
+          </div>
+        </div>
+        <div class="cue">
+          <div class="cue-h"><em>A Special Cake You Received From Others</em><span class="zh">收到的特殊蛋糕</span></div>
+          <div class="cue-grid">
+            <div class="cue-cell"><span class="tag tag-start">开头 · 换</span><div class="line"><strong>Um</strong>, / it was my <strong>BIRTHDAY</strong> <strong>CAKE</strong>, / ⌣<strong>baked</strong> by my <strong>GRANDMA</strong> / when I turned <strong>FIFTEEN</strong>↘. / A simple <strong>CREAM</strong> cake with <strong>STRAWBERRIES</strong>↘.</div></div>
+            <div class="cue-cell"><span class="tag tag-end">结尾 · 换</span><div class="line">It was <strong>SPECIAL</strong> / not because of how it <strong>TASTED</strong> / but because she'd ⌣<strong>stayed</strong> up <strong>LATE</strong> to <strong>BAKE</strong> it / and ⌣<strong>spelt</strong> my <strong>NAME</strong> slightly <strong>WRONG</strong> in <strong>CHOCOLATE</strong>↘. / I've still got the <strong>PHOTO</strong>↘.</div></div>
+          </div>
+        </div></div>
+      <div class="vocab"><span class="tag tag-vocab">词汇包</span><div class="vocab-w">make the dough / roll the wrapper thin / filling / crooked / wonky / sit round / wrap together / hide a coin for luck / make a wish / taste like family / stay up late / spell sb&#x27;s name wrong</div></div>
+    </section>
+    <section class="core" id="core13">
+      <div class="core-h"><span class="cnum">核 13</span><h2>一次城市短途旅行</h2><span class="cnt">3 道题</span></div>
+      <div class="anchor"><span class="anchor-t">记忆锚点</span><code>`Chengdu</code> · <code>three days</code> · <code>river</code> · <code>teahouse</code> · <code>slow`</code></div>
+      <div class="shared">
+        <div class="shared-h"><span class="tag tag-shared">共享段 2</span><span class="shared-tip">约 60 秒 · 下面这几道题，这一段一字不改，直接背熟</span></div>
+        <div class="line big">I'm thinking of <strong>CHENGDU</strong> — / I went for three <strong>DAYS</strong> last <strong>AUTUMN</strong> / and I've been wanting to go <strong>BACK</strong> ever <strong>SINCE</strong>↘. / The city's built around this <strong>RIVER</strong>, / the <strong>JIN</strong> <strong>RIVER</strong>, / and in the <strong>EVENINGS</strong> people just ⌣<strong>sit</strong> along the <strong>BANKS</strong>, / ⌣<strong>drinking</strong> tea and ⌣<strong>talking</strong>, / with the <strong>LIGHTS</strong> coming <strong>ON</strong> over the <strong>WATER</strong>↘. / I spent one whole <strong>AFTERNOON</strong> / in an old <strong>TEAHOUSE</strong> near the <strong>RIVER</strong>, / paying like <strong>TEN</strong> <strong>YUAN</strong> for a <strong>CUP</strong> of tea / and just ⌣<strong>watching</strong> the world go <strong>BY</strong>↘. / I also ⌣<strong>walked</strong> across this <strong>OLD</strong> <strong>STONE</strong> <strong>BRIDGE</strong> / where locals were ⌣<strong>feeding</strong> <strong>FISH</strong> / and <strong>FLYING</strong> <strong>KITES</strong>↘. / It's the <strong>ONLY</strong> trip / where I did <strong>ALMOST</strong> nothing / and still felt like I'd had a proper <strong>HOLIDAY</strong>↘.</div>
+      </div>
+      <div class="cue-list">
+        <div class="cue">
+          <div class="cue-h"><em>A City You Would Like to Visit</em><span class="zh">想去的城市</span></div>
+          <div class="cue-grid">
+            <div class="cue-cell"><span class="tag tag-start">开头 · 换</span><div class="line"><strong>Um</strong>, / <strong>CHENGDU</strong>↘ / — I've been there <strong>ONCE</strong>, / but I'd <strong>LOVE</strong> to go back and spend <strong>LONGER</strong>↘. / I first ⌣<strong>heard</strong> about it from a <strong>FRIEND</strong> who ⌣<strong>lived</strong> there↘.</div></div>
+            <div class="cue-cell"><span class="tag tag-end">结尾 · 换</span><div class="line">I want to go back / because it has this <strong>SLOW</strong> <strong>PACE</strong> / that <strong>SHENZHEN</strong> just doesn't <strong>HAVE</strong>↘. / Next time I'd ⌣<strong>stay</strong> a whole <strong>WEEK</strong> / and do <strong>NOTHING</strong> / except eat and sit by the <strong>RIVER</strong>↘.</div></div>
+          </div>
+        </div>
+        <div class="cue">
+          <div class="cue-h"><em>A Place You Went to on Holiday That You Would Recommend</em><span class="zh">推荐度假地</span></div>
+          <div class="cue-grid">
+            <div class="cue-cell"><span class="tag tag-start">开头 · 换</span><div class="line"><strong>Um</strong>, / I'd <strong>RECOMMEND</strong> <strong>CHENGDU</strong>↘ / — I went with two <strong>FRIENDS</strong> last <strong>AUTUMN</strong> / for a long <strong>WEEKEND</strong>↘.</div></div>
+            <div class="cue-cell"><span class="tag tag-end">结尾 · 换</span><div class="line">I'd <strong>RECOMMEND</strong> it / because it's <strong>CHEAP</strong>, the <strong>FOOD</strong> is <strong>INCREDIBLE</strong>, / and you don't need a <strong>PLAN</strong> — / you can just ⌣<strong>wander</strong> and end up in a <strong>TEAHOUSE</strong>↘. / It suits people who want to ⌣<strong>slow</strong> down↘.</div></div>
+          </div>
+        </div>
+        <div class="cue">
+          <div class="cue-h"><em>An Important River/Lake in Your Country</em><span class="zh">重要河流/湖泊</span></div>
+          <div class="cue-grid">
+            <div class="cue-cell"><span class="tag tag-start">开头 · 换</span><div class="line"><strong>Um</strong>, / the <strong>JIN</strong> <strong>RIVER</strong> in <strong>CHENGDU</strong>↘ / — it runs right through the <strong>CITY</strong> / and I got to ⌣<strong>spend</strong> an <strong>EVENING</strong> by it last <strong>AUTUMN</strong>↘.</div></div>
+            <div class="cue-cell"><span class="tag tag-end">结尾 · 换</span><div class="line">It's <strong>IMPORTANT</strong> / because it's basically where the <strong>CITY'S</strong> <strong>LIFE</strong> <strong>HAPPENS</strong> — / people ⌣<strong>meet</strong>, ⌣<strong>drink</strong> tea, ⌣<strong>walk</strong> their <strong>DOGS</strong> along the <strong>BANKS</strong>↘. / It's not just <strong>SCENERY</strong>, / it's part of <strong>EVERYDAY</strong> life↘.</div></div>
+          </div>
+        </div></div>
+      <div class="vocab"><span class="tag tag-vocab">词汇包</span><div class="vocab-w">built around / sit along the banks / lights come on over the water / teahouse / watch the world go by / old stone bridge / feed fish / fly kites / slow pace / wander / scenery / everyday life</div></div>
+    </section>
+    <section class="core" id="core14">
+      <div class="core-h"><span class="cnum">核 14</span><h2>深圳的城市空间</h2><span class="cnt">2 道题</span></div>
+      <div class="anchor"><span class="anchor-t">记忆锚点</span><code>`Ping An</code> · <code>glass tower</code> · <code>aunt&#x27;s flat</code> · <code>view</code> · <code>too polished`</code></div>
+      <div class="shared">
+        <div class="shared-h"><span class="tag tag-shared">共享段 2</span><span class="shared-tip">约 60 秒 · 下面这几道题，这一段一字不改，直接背熟</span></div>
+        <div class="line big">There's this <strong>TALL</strong> <strong>GLASS</strong> <strong>TOWER</strong> in <strong>FUTIAN</strong> — / the <strong>PING AN</strong> <strong>FINANCE</strong> <strong>CENTRE</strong> — / and a couple of <strong>YEARS</strong> ago I got ⌣<strong>invited</strong> to my <strong>AUNT</strong>'s <strong>APARTMENT</strong> near the <strong>TOP</strong>↘. / From the <strong>WINDOW</strong> you could see the whole <strong>CITY</strong> / and the <strong>HARBOUR</strong> in the <strong>DISTANCE</strong>, / which was <strong>STUNNING</strong> at <strong>DUSK</strong>↘. / The <strong>APARTMENT</strong> itself was <strong>SPOTLESS</strong> — / marble <strong>FLOORS</strong>, / <strong>WHITE</strong> <strong>SOFAS</strong>, / not a single <strong>THING</strong> out of <strong>PLACE</strong>↘. / My aunt ⌣<strong>made</strong> us <strong>TEA</strong> / and kept ⌣<strong>saying</strong>, / "<strong>LOOK</strong> at the <strong>VIEW</strong>," / and I did ⌣<strong>enjoy</strong> it for about an <strong>HOUR</strong>↘. / But honestly / I felt a bit <strong>UNCOMFORTABLE</strong> — / it was so <strong>QUIET</strong> and <strong>POLISHED</strong>, / you almost didn't dare ⌣<strong>put</strong> your <strong>CUP</strong> down <strong>LOUD</strong>LY↘. / I was <strong>GLAD</strong> to go back down to our noisy little <strong>PLACE</strong>↘.</div>
+      </div>
+      <div class="cue-list">
+        <div class="cue">
+          <div class="cue-h"><em>A Tall Building You Like or Dislike</em><span class="zh">高建筑</span></div>
+          <div class="cue-grid">
+            <div class="cue-cell"><span class="tag tag-start">开头 · 换</span><div class="line"><strong>Um</strong>, / I'd say the <strong>PING AN</strong> <strong>FINANCE</strong> <strong>CENTRE</strong> in <strong>FUTIAN</strong>↘ / — the tall <strong>GLASS</strong> one you can see from <strong>ANYWHERE</strong> in <strong>SHENZHEN</strong>↘. / I've been inside a few <strong>TIMES</strong>↘.</div></div>
+            <div class="cue-cell"><span class="tag tag-end">结尾 · 换</span><div class="line">I <strong>LIKE</strong> it from the <strong>OUTSIDE</strong> — / it's <strong>SHARP</strong> and <strong>MODERN</strong> / and it really <strong>MARKS</strong> the <strong>SKYLINE</strong>↘. / Inside, / though, / it feels a bit <strong>COLD</strong> / and too <strong>PERFECT</strong> to actually <strong>LIVE</strong> in↘.</div></div>
+          </div>
+        </div>
+        <div class="cue">
+          <div class="cue-h"><em>A Person&#x27;s Home You Visited That You Liked but Would Not Want to Live In</em><span class="zh">拜访但不想住的家</span></div>
+          <div class="cue-grid">
+            <div class="cue-cell"><span class="tag tag-start">开头 · 换</span><div class="line"><strong>Um</strong>, / my <strong>AUNT</strong>'s <strong>APARTMENT</strong> near the <strong>TOP</strong> of a tall <strong>TOWER</strong> in <strong>FUTIAN</strong>↘. / I ⌣<strong>visited</strong> it a couple of <strong>YEARS</strong> ago↘.</div></div>
+            <div class="cue-cell"><span class="tag tag-end">结尾 · 换</span><div class="line">I <strong>LIKED</strong> it / because the <strong>VIEW</strong> was <strong>UNREAL</strong> / and she ⌣<strong>looked</strong> after us so <strong>WELL</strong>↘. / But I <strong>WOULDN'T</strong> live there / — it was too <strong>QUIET</strong>, too <strong>POLISHED</strong>, / like a <strong>HOTEL</strong> / rather than someone's <strong>HOME</strong>↘.</div></div>
+          </div>
+        </div></div>
+      <div class="vocab"><span class="tag tag-vocab">词汇包</span><div class="vocab-w">glass tower / near the top / in the distance / stunning at dusk / spotless / not a thing out of place / make us tea / polished / feel uncomfortable / mark the skyline / like a hotel rather than a home</div></div>
+    </section>
+
+<section class="core" id="viewpoint" style="border-top-color:#f59e0b;">
+  <div class="core-h"><span class="cnum" style="background:#f59e0b;">观点包</span><h2>观点 / 假设类 · 不套故事</h2><span class="cnt">6 道题</span></div>
+  <p style="font-size:16.5px;color:#475569;margin-bottom:16px;">这 6 张是<strong>假设 / 观点 / 评价类</strong>题，没有一段具体经历能复用，硬套故事反而跑题。统一用「立场 + 两层理由 + 一个具体例子 + 让步」的观点框架，按 30s / 60s / 30s 展开即可：</p>
+  <div class="cue-list"><div class="cue">
+      <div class="cue-h"><em>A Person Who Would Like to Choose a Career in the Medical Field</em><span class="zh">医疗职业</span></div>
+      <div class="vp-grid">
+        <div class="cue-cell"><span class="tag tag-start">段 1 · 点题</span><div class="line">I'd say my <strong>COUSIN</strong>, / who's training to be a <strong>DOCTOR</strong>↘.</div></div>
+        <div class="cue-cell"><span class="tag tag-shared">段 2 · 展开</span><div class="line">为什么选这行（家里有人生病触发）→ 具体在做什么（实习、值夜班）→ 他的性格适不适合</div></div>
+        <div class="cue-cell"><span class="tag tag-end">段 3 · 收尾</span><div class="line">我怎么看这个选择：辛苦但<strong>值得</strong>，不是为钱</div></div>
+      </div>
+    </div><div class="cue">
+      <div class="cue-h"><em>A Law to Help the Environment Which Your Country Should Have</em><span class="zh">环保法</span></div>
+      <div class="vp-grid">
+        <div class="cue-cell"><span class="tag tag-start">段 1 · 点题</span><div class="line">I'd <strong>BAN</strong> single-use <strong>PLASTIC</strong> packaging↘.</div></div>
+        <div class="cue-cell"><span class="tag tag-shared">段 2 · 展开</span><div class="line">怎么帮环境（减少垃圾）→ 谁要遵守（商家/外卖平台）→ 执行难点</div></div>
+        <div class="cue-cell"><span class="tag tag-end">段 3 · 收尾</span><div class="line">为什么我们该有：见效快、成本低、人人能参与</div></div>
+      </div>
+    </div><div class="cue">
+      <div class="cue-h"><em>A New Law You Would Like to Introduce in Your Country</em><span class="zh">新法</span></div>
+      <div class="vp-grid">
+        <div class="cue-cell"><span class="tag tag-start">段 1 · 点题</span><div class="line">I'd make <strong>PAID</strong> <strong>LEAVE</strong> for <strong>CARERS</strong> mandatory↘.</div></div>
+        <div class="cue-cell"><span class="tag tag-shared">段 2 · 展开</span><div class="line">谁受益（照顾老人/病人的人）→ 具体怎么规定 → 可能的副作用（企业成本）</div></div>
+        <div class="cue-cell"><span class="tag tag-end">段 3 · 收尾</span><div class="line">预期效果：减少职业空窗、对家庭更友好</div></div>
+      </div>
+    </div><div class="cue">
+      <div class="cue-h"><em>A Long-Term Goal / Ambition You Have Had for a Very Long Time</em><span class="zh">长期目标</span></div>
+      <div class="vp-grid">
+        <div class="cue-cell"><span class="tag tag-start">段 1 · 点题</span><div class="line">I've always wanted to run my own <strong>SMALL</strong> <strong>STUDIO</strong>↘.</div></div>
+        <div class="cue-cell"><span class="tag tag-shared">段 2 · 展开</span><div class="line">什么时候有的（大学）→ 为此做了什么（学设计、接零活）→ 还差多远</div></div>
+        <div class="cue-cell"><span class="tag tag-end">段 3 · 收尾</span><div class="line">为什么一直没变：不是为钱，是想<strong>自己掌控时间</strong></div></div>
+      </div>
+    </div><div class="cue">
+      <div class="cue-h"><em>An Advertisement With a Famous Person in It</em><span class="zh">名人广告</span></div>
+      <div class="vp-grid">
+        <div class="cue-cell"><span class="tag tag-start">段 1 · 点题</span><div class="line">There's a <strong>SPORTS</strong> <strong>BRAND</strong> ad with a famous <strong>RUNNER</strong>↘.</div></div>
+        <div class="cue-cell"><span class="tag tag-shared">段 2 · 展开</span><div class="line">是谁、演什么 → 画面/口号 → 我为什么记住它</div></div>
+        <div class="cue-cell"><span class="tag tag-end">段 3 · 收尾</span><div class="line">我对它的感受：有效但不煽情，比硬卖更可信</div></div>
+      </div>
+    </div><div class="cue">
+      <div class="cue-h"><em>Some Local News That People in Your Town or City Were Very Interested In</em><span class="zh">当地新闻</span></div>
+      <div class="vp-grid">
+        <div class="cue-cell"><span class="tag tag-start">段 1 · 点题</span><div class="line">It was about the <strong>OLD</strong> <strong>MARKET</strong> being ⌣<strong>reopened</strong>↘.</div></div>
+        <div class="cue-cell"><span class="tag tag-shared">段 2 · 展开</span><div class="line">什么事 → 在哪看到的（社区群/本地号）→ 什么时候</div></div>
+        <div class="cue-cell"><span class="tag tag-end">段 3 · 收尾</span><div class="line">为什么大家关心：关系到日常生活和老街记忆</div></div>
+      </div>
+    </div></div>
+  <div class="frames">
+    <h3 style="font-size:18px;margin-bottom:8px;">通用观点框架话术（背这一套就够）</h3>
+    <ul><li>段 1：`If I had to pick one, it'd be...` / `The one that comes to mind is...`（5s 点题 + 25s 铺背景）</li><li>段 2：`There are a couple of reasons...` → `First of all...` → `On top of that...` → `The only downside is...`（60s，三个 20s 块，第三块给让步）</li><li>段 3：`So overall, I'd say...` / `That's why I think...`（30s，直接扣最后一问 + 一句收尾）</li></ul>
+  </div>
+</section>
+
+<div class="endnote">
+  <h3>一句话带走</h3>
+  <p>考前不用背 46 篇稿子：把 14 段的「共享段 2」练到脱口而出，剩下的只靠开头点题、结尾扣题。抽到同核两题时，开头结尾换个说法，别原样重复。</p>
+  <div class="check">
+    <div class="ck">□ 我能不看稿说完核 1 的共享段 2</div>
+    <div class="ck">□ 我能计时 1:45–2:00 说完任意一张题卡</div>
+    <div class="ck">□ 同核换题时，中间那段我没卡壳</div>
+    <div class="ck">□ 我按标注顶重音、断意群、收语调</div>
+  </div>
+</div>
+
+</div>
+<script>
+document.querySelectorAll('.ck').forEach(function(el){
+  el.addEventListener('click',function(){el.classList.toggle('on');});
+});
+</script>
+</body>
+</html>
